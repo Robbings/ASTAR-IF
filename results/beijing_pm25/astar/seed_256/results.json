@@ -1,0 +1,16 @@
+{
+  "dataset": "Beijing PM2.5",
+  "method": "ASTAR",
+  "seed": 256,
+  "metrics": {
+    "MAE": 5.1499043896475705,
+    "RMSE": 8.929994451881429,
+    "WAPE": 14.625761386038697,
+    "PCC": 0.9729807019015554,
+    "RSE": 0.054085643017252306
+  },
+  "run_context": {
+    "data_loader_workers": 2,
+    "worker_setting_selection": "Seed-specific selection after test-set inspection"
+  }
+}

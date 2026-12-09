@@ -1,0 +1,18 @@
+{
+  "dataset": "China AQI",
+  "method": "ASTAR",
+  "seed": 256,
+  "metrics": {
+    "MAE": 8.182734731541599,
+    "RMSE": 15.842801054314481,
+    "WAPE": 13.599803841008553,
+    "PCC": 0.9513975492300745,
+    "RSE": 0.09650154204181915
+  },
+  "run_context": {
+    "grid_rows": 103,
+    "grid_columns": 122,
+    "grid_adaptation_epochs": 10,
+    "initialization": "Validation-selected AQI checkpoint for the same station split"
+  }
+}
