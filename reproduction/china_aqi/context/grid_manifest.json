@@ -1,0 +1,26 @@
+{
+  "method": "linear triangulation with nearest-point hull boundary extension",
+  "grid_budget": 12844,
+  "height": 103,
+  "width": 122,
+  "cells": 12566,
+  "source_cells": 12844,
+  "feature_channels": 10,
+  "extrapolated_cells": 4101,
+  "boundary_distance_median_km": 280.23185689324026,
+  "boundary_distance_max_km": 1551.1882349703935,
+  "source_features_sha256": "4dff61609393f372715656575214a4a4e7541a00a99c455e94e3e21464a066cc",
+  "source_coordinates_sha256": "59e70d04392b64d7ba0c09b4978ae09c51aed34402c2dba8795b5d11c477e265",
+  "features_sha256": "a9a29396d5aa88df78590041e904a9de9ade9c8ca45047fb5537f094f80789a5",
+  "coordinates_sha256": "16c60fedb906e33e47ffd84dbc0a7ee501a7ebb3c690ea645bf4d4158ba2852c",
+  "bounds_km": [
+    [
+      -2470.0,
+      -1860.0
+    ],
+    [
+      2030.0,
+      1910.0
+    ]
+  ]
+}

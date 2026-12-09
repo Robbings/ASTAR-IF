@@ -3,16 +3,21 @@
   "method": "ASTAR",
   "seed": 256,
   "metrics": {
-    "MAE": 8.182734731541599,
-    "RMSE": 15.842801054314481,
-    "WAPE": 13.599803841008553,
-    "PCC": 0.9513975492300745,
-    "RSE": 0.09650154204181915
+    "MAE": 8.182321542041315,
+    "RMSE": 15.19177363441997,
+    "WAPE": 13.599117115074328,
+    "PCC": 0.9546221285758301,
+    "RSE": 0.08873343154530891
   },
   "run_context": {
     "grid_rows": 103,
     "grid_columns": 122,
-    "grid_adaptation_epochs": 10,
-    "initialization": "Validation-selected AQI checkpoint for the same station split"
+    "initialization": "Random initialization",
+    "selection_metric": "Validation MAE",
+    "selected_epoch": 30,
+    "validation_mae": 7.965164453981331,
+    "scored_samples": 2799560,
+    "checkpoint_sha256": "136e625020f1472c617ed2458f5983641ff05a32406f8debb199a7690e9b0d68",
+    "test_targets_sha256": "a76b16622b9519f73b11e8e50349c09a10f124415f019c1533b7b88acfec07f8"
   }
 }

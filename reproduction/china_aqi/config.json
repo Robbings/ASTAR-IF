@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "name": "china_aqi",
+    "num_stations": 1720
+  },
+  "backbone": {
+    "num_layers": 4,
+    "channels": 64,
+    "nheads": 8,
+    "is_adp": true,
+    "proj_t": 16,
+    "use_spatial_attn": true
+  },
+  "model": {
+    "target_dim": 1720,
+    "seq_len": 72,
+    "time_emb_dim": 128,
+    "feature_emb_dim": 64
+  },
+  "recp": {
+    "enabled": true,
+    "spatial_encoding_file": "station_spatial_encoding.npy"
+  },
+  "anchor": {
+    "enabled": true,
+    "num_anchors": 128,
+    "model_dim": 64,
+    "repulsion_radius_km": 20.0,
+    "sigma_floor_km": 25,
+    "gather_sigma_floor_km": 15,
+    "anchor_attention_temperature": 0.5,
+    "anchor_coord_token_scale": 1.0,
+    "anchor_spatial_bias_scale": 4.0,
+    "anchor_prior_sigma": 0.06,
+    "aux_loss_weight": 0.1,
+    "loss_weights": {
+      "ortho": 0.0,
+      "repulse": 0.0
+    }
+  }
+}

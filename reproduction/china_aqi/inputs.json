@@ -1,0 +1,26 @@
+{
+  "shape": [
+    8760,
+    1720
+  ],
+  "observations": {
+    "pollution.npy": "93463d9aa7ddcd42f924c0aedb92bff16fb5b92a162504dbdd47a9aae2f2f074",
+    "stations.csv": "9d2a5884172773e0b1b96dc219cc494933c9eb9880eb4e20a2e7afe968c2267e",
+    "timestamps.npy": "42e8b97ca466448266218dc2173f56bc193c5422d4b9d4911f421efbe8b45950",
+    "observations.npz": "8f18517797b728592d6ddfe8e58a7a31261d734949391a0d00779bd9bd9c34d0"
+  },
+  "context": {
+    "grid.npy": "a9a29396d5aa88df78590041e904a9de9ade9c8ca45047fb5537f094f80789a5",
+    "grid_coords_km.npy": "16c60fedb906e33e47ffd84dbc0a7ee501a7ebb3c690ea645bf4d4158ba2852c",
+    "grid_manifest.json": "e4e1da7565684409cec86fccdfbd86193b315e96c2e21e75d93a5404eb4ccf24",
+    "seed_2026/adj_geo.npy": "175d53209dee3200831bde2f09e9e8f90d495959c9df20dc8df96ee16b722e9b",
+    "seed_2026/adj_sem.npy": "9c4d9d76f7b71eff93a864b8463ba1df57f7c15800e1913308a0e11fef7ad00a",
+    "seed_256/adj_geo.npy": "adf1d043dd2225cb04268767143d352d1499cf7c49742e99d9641fe945b860d2",
+    "seed_256/adj_sem.npy": "9c4d9d76f7b71eff93a864b8463ba1df57f7c15800e1913308a0e11fef7ad00a",
+    "seed_42/adj_geo.npy": "d225bd6c7cfc5589dee14254c42930aed8c8ca94cdd2ceabf6a3db528fb445ac",
+    "seed_42/adj_sem.npy": "9c4d9d76f7b71eff93a864b8463ba1df57f7c15800e1913308a0e11fef7ad00a",
+    "station_coords_km.npy": "3dff8a5eb8b4869d6ab8cfc55c193804e53b0b7269d201de7588ec2819909c75",
+    "station_embeddings_weighted_avg_k10.npy": "d3d1d8c479334c592669f9196c0b31b66eb4a785e9f9e23de0302165d1215383",
+    "station_spatial_encoding.npy": "85a2c3af1e1b552b2a6c4a6f5a29a12d5fbcb10f3721ff7a687ac2509c7ea133"
+  }
+}
